@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Times New Roman', Times, serif;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-block: 40px;
+    background-image: url("https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&q=80&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&w=1770");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #fff;
+}
+
+header{
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+}
+
+header h1{
+    color: #000;
+}
+
+header form .search-container{
+    margin-top: 20px;
+    position: relative;
+    /* background: transparent; */
+    color: #fff;
+}
+
+header form .search-container input{
+    width: 100%;
+    font-size: 18px;
+    padding: 12px 24px;
+    border-radius: 20px;
+    border: none;
+    background: transparent;
+    background-color: #eee;
+    
+}
+
+header form .search-container .material-symbols-outlined{
+    position: absolute;
+    right: 10px;
+    bottom: 12px;
+    color: #777;
+    cursor: pointer;
+}
+
+.images-container{
+    margin-block: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.images-container img{
+    width: 300px;
+    height: 280px;
+}
+
+.images-container .imageDiv{
+    position: relative;
+}
+
+.images-container .overlay{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    transition: height 0.3 ease;
+}
+
+.imageDiv:hover.overlay{
+    height: 100%;
+}
+
+
+/* responsive Code */
+@media screen and (max-width:920px){
+    header{
+        width: 80%;
+    }
+}
+.download-btn{
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: black;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    display: none;
+}
+
+.imageDiv:hover .download-btn{
+    display: block;
+}
